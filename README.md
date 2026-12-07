@@ -17,10 +17,3 @@ HTML, CSS and JavaScript (no libraries)
 ## How to run
 Download the files into one folder and open `index.html` in a browser.
 
-## What I want to add next
-- Edit a task
-- Subjects and priority levels
-- Dark mode
-
-## Credits
-First version built with help from Claude (AI).
