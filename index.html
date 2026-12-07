@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>📚 Study Planner</h1>
+    <p class="subtitle">Plan your tasks and never miss a deadline.</p>
+
+    <form id="task-form">
+      <input id="title" type="text" placeholder="What do you need to study?" aria-label="Task name" maxlength="80" required>
+      <input id="due" type="date" aria-label="Due date" required>
+      <button type="submit">Add task</button>
+    </form>
+
+    <p id="progress-text"></p>
+    <progress id="progress" value="0" max="1" aria-label="Tasks completed"></progress>
+
+    <nav>
+      <button type="button" data-filter="all" class="active">All</button>
+      <button type="button" data-filter="pending">Pending</button>
+      <button type="button" data-filter="done">Done</button>
+    </nav>
+
+    <ul id="task-list"></ul>
+    <p id="empty">No tasks to show.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
